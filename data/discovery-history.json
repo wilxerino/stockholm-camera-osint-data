@@ -1,10 +1,10 @@
 [
   {
     "accepted_count": 241,
-    "candidate_count": 293,
+    "candidate_count": 292,
     "discovered_at": "2026-09-24",
     "failure_history": [],
-    "last_checked": "2026-09-24",
+    "last_checked": "2026-12-07",
     "reason": "293 published coordinates validated; 241 imported at medium confidence; 52 near an existing camera held for duplicate review.",
     "source_id": "fartkameran-stockholm-safety-list",
     "status": "partially_accepted"
@@ -13,8 +13,13 @@
     "accepted_count": 202,
     "candidate_count": 202,
     "discovered_at": "2026-09-24",
-    "failure_history": [],
-    "last_checked": "2026-09-24",
+    "failure_history": [
+      {
+        "date": "2026-12-07",
+        "reason": "all public ATM discovery endpoints failed: HTTP Error 502: Bad Gateway; Expecting value: line 1 column 1 (char 0)"
+      }
+    ],
+    "last_checked": "2026-12-07",
     "source_id": "openstreetmap-stockholm-atms",
     "status": "accepted"
   },
@@ -26,19 +31,23 @@
       {
         "date": "2026-09-24",
         "reason": "HTTP Error 504: Gateway Timeout"
+      },
+      {
+        "date": "2026-12-07",
+        "reason": "all public Overpass endpoints unavailable: https://overpass-api.de/api/interpreter: HTTP Error 502: Bad Gateway; https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0)"
       }
     ],
-    "last_checked": "2026-09-24",
+    "last_checked": "2026-12-07",
     "reason": "174 exact camera/speed-camera OSM nodes revalidated through OSM API; low confidence, no feeds; ODbL attribution and share-alike applied.",
     "source_id": "openstreetmap-stockholm-surveillance",
     "status": "accepted"
   },
   {
     "accepted_count": 327,
-    "candidate_count": 327,
+    "candidate_count": 334,
     "discovered_at": "2026-09-24",
     "failure_history": [],
-    "last_checked": "2026-09-24",
+    "last_checked": "2026-12-07",
     "reason": "327 unique public still-image listings accepted after source and schema review; direction retained, FOV/range null",
     "source_id": "trafiken-nu-stockholm-camera-list",
     "status": "accepted"
